@@ -1,0 +1,11 @@
+created: 20240622135301876
+modified: 20240715150118618
+tags: 模板 小工具
+title: 黑幕
+type: text/vnd.tiddlywiki
+
+<!--
+因为发现普通的黑幕样式很影响截图，我放黑幕主要是用来吐槽，而非防剧透
+-->
+<$parameters 内容="黑幕" >
+<span class="heimu"><<内容>></span>

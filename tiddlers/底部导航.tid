@@ -1,0 +1,18 @@
+color: #9d46af
+created: 20240613150208709
+data-tag: clear-color
+modified: 20240731091624232
+tags: 模板 底部导航 基础模板
+title: 底部导航
+type: text/vnd.tiddlywiki
+
+<$parameters 标题="导航标题">
+<table align="center" style="position: relative; clear: both; width: 100%; " cellpadding="1" cellspacing="1">
+<tbody>
+<tr>
+<th align="center" class="title-style force-link-title" colspan="2"><<标题>></th>
+</tr>
+<$slot $name="内文"/>
+</tbody>
+</table>
+</$parameters>

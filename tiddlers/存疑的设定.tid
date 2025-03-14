@@ -1,0 +1,12 @@
+created: 20240726152027436
+modified: 20240726152130776
+tags: 模板 警示条
+title: 存疑的设定
+
+<$transclude $tiddler="警示条" 颜色="#ff8800">
+<$fill $name="内文">
+<tr>
+  <td class="warn-icon">⚠️</td>
+  <td>此段文字待考证，仍不确定为正式设定</td>
+</tr>
+</$fill></$transclude>

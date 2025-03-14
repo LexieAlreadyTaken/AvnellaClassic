@@ -1,0 +1,10 @@
+created: 20240613155406852
+modified: 20240614164532853
+tags: 模板 组件模板
+title: 底部导航/板块
+
+<$parameters 标题="板块标题">
+<tr>
+<th align="center" class="block-title-style" colspan="2"><<标题>></th>
+</tr>
+</$parameters>

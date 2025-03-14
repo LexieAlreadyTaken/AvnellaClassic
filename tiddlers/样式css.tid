@@ -1,0 +1,44 @@
+created: 20240715150103739
+modified: 20240725085540571
+tags: css $:/tags/Stylesheet
+title: 样式css
+type: 
+
+/* 黑幕（From 萌娘百科 CC BY-NC-SA 3.0，有删改） */
+.heimu,
+.heimu a,
+a .heimu,
+.heimu a.new {
+    background-color: #252525;
+    color: #ffe;
+    text-shadow: none;
+    transition: all .14s linear 0s;
+}
+/* 警示条 */
+.warning-banner-out{
+    text-align: center;
+}
+.warning-banner{
+    display: inline-table;
+    border: 0;
+    border-spacing: 3px;
+    border:2px solid #e0e0e0;
+    background-color:#F8F8F8;
+    color:#000;
+    margin:0.5em auto;
+    font-size: 14px;
+    font-weight: bold;
+}
+.warning-banner  td{
+    padding: 0.25em;
+    border-width: 0;
+}
+.warning-banner tr > td{
+    padding-left: 1.3em;
+}
+.warning-banner .warn-icon{
+    vertical-align: top;
+    padding: 0;
+    font-size: 28px;
+    line-height: 24px;
+}

@@ -1,0 +1,7 @@
+created: 20240725090842585
+modified: 20240728101758430
+tags: 模板 展示 小工具
+title: 展示/色值
+
+<$parameters 彩="#ff0000" 字="">
+<span title=<<彩>> style=`background-color:$(彩)$; width:1em; height:1em; display: inline-block;margin:0 2px;transform:translateY(2px);`></span><$text text={{{ [<字>is[blank]then<彩>else<字>] }}}/>

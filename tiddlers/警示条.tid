@@ -1,0 +1,12 @@
+created: 20240718103945281
+modified: 20240725090758030
+tags: 模板 警示条
+title: 警示条
+
+<$parameters 内容="" 颜色="red" >
+<div class="warning-banner-out">
+  <table class="warning-banner" style=`border-left:10px solid $(颜色)$;`>
+    <<内容>>
+    <$slot $name="内文"/>
+  </table>
+</div>

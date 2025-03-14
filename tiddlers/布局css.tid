@@ -1,0 +1,20 @@
+created: 20240718145002960
+modified: 20240723163203412
+tags: css $:/tags/Stylesheet
+title: 布局css
+type: 
+
+/*flex结构的“浮动侧栏”*/
+p:has(.side-col-parent){
+    margin: -0.83em 0;
+}
+.side-col-parent {
+    display: flex;
+}
+.side-col {
+    margin-top: -20px;
+    padding-left: 30px;
+}
+.side-col td {
+    min-width: 100px;
+}

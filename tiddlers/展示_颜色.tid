@@ -1,0 +1,7 @@
+created: 20240725090644941
+modified: 20240725093404650
+tags: 模板 展示 小工具
+title: 展示/颜色
+
+<$parameters 彩="#ff0000">
+<span title=<<彩>> style=`background-color:$(彩)$; width:1em; height:1em; display: inline-block;margin:0 2px;transform:translateY(2px);`></span>

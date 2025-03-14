@@ -1,0 +1,46 @@
+created: 20240613151231071
+modified: 20240725085831286
+tags: css $:/tags/Stylesheet
+title: 通用css
+type: 
+
+h1{
+   font-size: 1.5em;
+   line-height: unset;
+}
+h2{
+   font-size: 1.2em;
+   line-height: unset;
+   margin-bottom: 0;
+}
+h3{
+   font-size: 1em;
+   font-weight: bold;
+   line-height: unset;
+}
+h2.compact + p{
+   margin-top: 0;
+}
+strong a.tc-tiddlylink{
+   font-weight: bold;
+}
+.force-link-color a, .force-link-color a:visited{
+	color: inherit;
+	text-decoration: none;
+}
+.force-link-color a.new, .force-link-color a.new:visited{
+	color: inherit;
+	text-decoration: underline;
+}
+/*“折叠”模板用*/
+.collapsable th button{
+   font-weight: bold;
+}
+/*“参考资料”用*/
+.ref-list ul{
+   list-style: none;
+   padding-inline-start: 20px;
+}
+.developer-notes{
+   font-family: serif;
+}

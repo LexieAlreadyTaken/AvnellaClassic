@@ -1,0 +1,12 @@
+created: 20240624142530659
+modified: 20240624142556841
+tags: 模板 小工具
+title: 双删除线
+
+<style>
+.double {
+    text-decoration: line-through;
+    text-decoration-style: double;
+}</style>
+<$parameters 内容="双删除线" >
+<span class="double"><<内容>></span>

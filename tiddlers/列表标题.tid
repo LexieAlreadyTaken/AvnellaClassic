@@ -1,0 +1,8 @@
+created: 20240628020959611
+modified: 20240701132720059
+tags: 模板 小工具
+title: 列表标题
+
+<$parameters 内容="标题" >
+<span class="force-link-title">''<<内容>>''：</span>
+</$parameters>

@@ -1,0 +1,30 @@
+/*----- structure */
+.accordion-parent table {
+    margin: 0;
+    border-bottom: 0;
+}
+.accordion-parent table td.block-title-style.sider {
+    border-bottom: 0;
+}
+.accordion {
+    width: 100%;
+    display: table;
+}
+.accordion__title {
+    font-weight: bold;
+    text-align: center;
+	cursor: pointer;
+	transition: .3s ease;
+    border-top: 1px solid white;
+}
+.accordion__content > p {
+    margin: 0;
+    display: table;
+}
+.accordion__content td {
+    padding: 0px 7px;
+}
+.accordion__content.tc-reveal p {
+    width: 100%;
+    margin: 0;
+}

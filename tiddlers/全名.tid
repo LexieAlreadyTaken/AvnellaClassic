@@ -1,0 +1,11 @@
+created: 20240728104321738
+modified: 20240801071545488
+tags: 模板 基础模板 展示
+title: 全名
+
+<!--显示记录在caption中的词条全名-->
+<$parameters 内容="条目待创建">
+<$list filter="[<内容>has[caption]get[caption]] :else[<currentTiddler>]" variable=name >
+<$link to=<<内容>>><<name>></$link>
+</$list>
+

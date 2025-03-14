@@ -1,0 +1,19 @@
+created: 20240703095414790
+modified: 20240711154640562
+tags: 模板 基础模板
+title: 折叠
+
+<$parameters 标题="折叠标题" 内容="" >
+<table class="collapsable">
+<th>
+<$button class="tc-btn-invisible" popup=<<qualify "$:/temp/popup">>>
+<<标题>>
+</$button>
+</th>
+<tr>
+<$reveal type="nomatch" state=<<qualify "$:/temp/popup">> text="">
+<<内容>>
+<$slot $name="内文"/>
+</$reveal>
+</tr>
+</table>

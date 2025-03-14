@@ -1,0 +1,7 @@
+created: 20240624160522327
+modified: 20240625152233943
+tags: 模板 小工具
+title: 彩字
+
+<$parameters 彩="#ff0000" 字="jjj">
+<span style={{{ [[color:]addsuffix<彩>] }}}><<字>></span>

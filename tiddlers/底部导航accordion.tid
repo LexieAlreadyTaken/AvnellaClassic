@@ -1,0 +1,20 @@
+created: 20240713132140244
+modified: 20240731093329461
+tags: $:/tags/Macro 模板 底部导航
+title: 底部导航accordion
+
+\define 底部导航accordion(filter, stateTiddler:01)
+<$let stateTiddler={{{ [[$:/state/accordion/$stateTiddler$]addsuffix<qualify>] }}}
+      btn-actions='<$action-setfield  $tiddler=<<stateTiddler>> $field=text $value={{{ [<stateTiddler>get[text]match<currentTiddler>then[]else<currentTiddler>] }}} />' >
+<div class="accordion">
+<$list filter=<<__filter__>> >
+<$button class="accordion__title title-style" actions=<<btn-actions>>  tag=div>
+<$view field=caption><$view field=title/></$view>
+</$button>
+<$reveal type="match" state=<<stateTiddler>> text=<<currentTiddler>> class="accordion__content" tag=div>
+<$transclude mode=block/>
+</$reveal>
+</$list>	
+</div>      
+</$let>
+\end

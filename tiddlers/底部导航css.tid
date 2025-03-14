@@ -1,0 +1,46 @@
+created: 20240703092244863
+modified: 20240731092028094
+tags: $:/tags/Stylesheet css
+title: 底部导航css
+
+.title-style{
+	color:#000000;
+	background-color:#ffffff;
+	width:100%;
+}
+.block-title-style{
+	color:#000000;
+	background-color:#ffffff;
+	width:100%;
+	font-weight: bold;
+	border-top: 3px solid white;
+	border-bottom: 3px solid white;
+}
+.block-title-style.sider{
+	width:15%;
+	border-top: 1px solid white;
+	border-bottom: 1px solid white;
+}
+/*主要用于底部导航中的标题*/
+.force-link-title a, .force-link-title a:visited{
+	color: inherit;
+	text-decoration: none;
+	font-weight: bold;
+}
+.force-link-title a.new, .force-link-title a.new:visited{
+	color: inherit;
+	text-decoration: underline;
+	font-weight: bold;
+}
+/*多个底部导航的切换标签页*/
+.bottom-tabs .tc-tab-content {
+    /*不知为什么，设置成0完全没有用，效果和默认的14一样*/
+    margin-top: -12px;
+}
+.bottom-tabs .tc-tab-buttons{
+    margin-bottom: -1px;
+}
+.stylized {
+    width: 100%;
+    display: table;
+}

@@ -1,0 +1,7 @@
+created: 20240718090106992
+modified: 20240718090220553
+tags: 模板
+title: ruby
+
+<$parameters 下="下面的字" 上="上面的字" >
+<ruby><<下>><rt><<上>></rt></ruby>
