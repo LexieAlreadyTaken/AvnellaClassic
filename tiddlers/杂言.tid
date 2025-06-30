@@ -1,0 +1,11 @@
+color: #78c48f
+created: 20250630092529611
+modified: 20250630092744120
+tags: 诗的体裁
+title: 杂言
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

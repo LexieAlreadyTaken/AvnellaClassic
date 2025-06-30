@@ -1,0 +1,11 @@
+caption: 分类标签列表
+created: 20250630092949296
+modified: 20250630093006419
+tags: $:/tags/TextEditor/Snippet
+title: 分类标签列表
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

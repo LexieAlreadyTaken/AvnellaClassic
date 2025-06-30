@@ -1,5 +1,11 @@
 color: #78c48f
 created: 20240814155244773
-modified: 20240814155248265
+modified: 20250630092229196
 tags: 
 title: 七言残句
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

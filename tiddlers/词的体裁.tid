@@ -1,0 +1,11 @@
+color: #b968df
+created: 20250630093140950
+modified: 20250630093222994
+tags: 分类方式
+title: 词的体裁
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

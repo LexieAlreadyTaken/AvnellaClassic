@@ -1,5 +1,11 @@
 color: #78c48f
 created: 20240814152519780
-modified: 20240814152523461
-tags: 
+modified: 20250630092909718
+tags: 诗的体裁
 title: 七言八句
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

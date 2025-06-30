@@ -1,0 +1,11 @@
+color: #40b563
+created: 20250630092720962
+modified: 20250630092736643
+tags: 分类方式
+title: 诗的体裁
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

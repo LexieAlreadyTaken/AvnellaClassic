@@ -1,5 +1,11 @@
 color: #37b0fb
 created: 20240814154518964
-modified: 20240814154538992
+modified: 20250630093530742
 tags: 
 title: 现代诗
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

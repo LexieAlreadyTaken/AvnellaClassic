@@ -1,5 +1,15 @@
 color: #c56dee
 created: 20240814155200922
-modified: 20240814155219585
+modified: 20250630093137491
 tags: 
 title: 词
+
+!词的体裁
+{{词的体裁}}
+
+!词
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

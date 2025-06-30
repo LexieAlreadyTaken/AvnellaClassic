@@ -1,5 +1,11 @@
 color: #e8b8ff
 created: 20240815150410113
-modified: 20240815150413029
-tags: 
+modified: 20250630093308611
+tags: 词的体裁
 title: 中调
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

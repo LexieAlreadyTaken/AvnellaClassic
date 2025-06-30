@@ -1,4 +1,14 @@
 color: #4dc771
 created: 20240814152453389
-modified: 20240814152542992
+modified: 20250630092813813
 title: 诗
+
+!诗的体裁
+{{诗的体裁}}
+
+!诗
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

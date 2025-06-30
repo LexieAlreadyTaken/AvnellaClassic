@@ -1,5 +1,11 @@
 color: #78c48f
 created: 20240814152524753
-modified: 20240814152526830
-tags: 
+modified: 20250630092902196
+tags: 诗的体裁
 title: 歌行体
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>

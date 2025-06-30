@@ -1,5 +1,11 @@
 color: #78c48f
 created: 20240814160917934
-modified: 20240814160922936
-tags: 
+modified: 20250630092755670
+tags: 诗的体裁
 title: 五言古诗
+
+<ul>
+<$list filter="[tag<currentTiddler>]">
+<li><$link /></li>
+</$list>
+</ul>
