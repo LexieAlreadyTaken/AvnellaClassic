@@ -1,5 +1,5 @@
 created: 20240715150103739
-modified: 20240725085540571
+modified: 20250619103052947
 tags: css $:/tags/Stylesheet
 title: 样式css
 type: 
@@ -14,31 +14,31 @@ a .heimu,
     text-shadow: none;
     transition: all .14s linear 0s;
 }
-/* 警示条 */
-.warning-banner-out{
-    text-align: center;
+.heimu a,
+a .heimu,
+.heimu a.new {
+    text-decoration: underline;
 }
-.warning-banner{
-    display: inline-table;
-    border: 0;
-    border-spacing: 3px;
-    border:2px solid #e0e0e0;
-    background-color:#F8F8F8;
-    color:#000;
-    margin:0.5em auto;
-    font-size: 14px;
-    font-weight: bold;
+.kaiti-quote {
+  font-family: 华文楷体;
+  font-size: 15px;
 }
-.warning-banner  td{
-    padding: 0.25em;
-    border-width: 0;
+.k {
+  font-family: 华文楷体;
+  font-size: 15px;
 }
-.warning-banner tr > td{
-    padding-left: 1.3em;
+.s{
+   font-family: serif; /*宋体*/
 }
-.warning-banner .warn-icon{
-    vertical-align: top;
-    padding: 0;
-    font-size: 28px;
-    line-height: 24px;
+.spaced {
+	letter-spacing: 0.2em;
+}
+.spaced.heimu {
+	letter-spacing: 0.4em;
+	padding-left: 0.2em;
+}
+.img-subtitle {
+	font-family: serif; /*宋体*/
+	width: 100%;
+	text-align: center;
 }
